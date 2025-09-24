@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Encontre pacotes de viagens Nacionais e Internacionais com até 40% OFF. Roteiros personalizados, suporte 24/7 e o melhor preço garantido. Realize a viagem dos seus sonhos hoje!">
+    <meta name="keywords" content="viagens, pacotes de viagens, agência de viagens, viajar, turismo, fernando de noronha, gramado, paris, cancún, promoção de viagens">
+    <meta name="author" content="Thaís Couto - Viagens">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.suaagencia.com.br/"> <!-- TROQUE PELA URL REAL DO SEU SITE -->
+    <meta property="og:title" content="Sua Próxima Aventura Começa Aqui - Agência de Viagens">
+    <meta property="og:description" content="Pacotes de viagens com até 40% OFF. Roteiros personalizados e suporte 24/7.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1200&auto=format&fit=crop">
+
+    <!-- Twitter Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.suaagencia.com.br/"> <!-- TROQUE PELA URL REAL DO SEU SITE -->
+    <meta name="twitter:title" content="Sua Próxima Aventura Começa Aqui - Agência de Viagens">
+    <meta name="twitter:description" content="Pacotes de viagens com até 40% OFF. Roteiros personalizados e suporte 24/7.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=1200&auto=format&fit=crop">
+
+    <title>Thaís Couto - Agência de Viagens</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        @keyframes pulse-shadow {
+            0% {
+                box-shadow: 0 4px 15px 0 rgba(255, 107, 0, 0.75);
+            }
+            50% {
+                box-shadow: 0 6px 25px 0 rgba(255, 107, 0, 0.9);
+            }
+            100% {
+                box-shadow: 0 4px 15px 0 rgba(255, 107, 0, 0.75);
+            }
+        }
+        .cta-button {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px 0 rgba(255, 107, 0, 0.75);
+            animation: pulse-shadow 2s infinite;
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px 0 rgba(255, 107, 0, 0.9);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            transition: all 0.3s ease;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+        .font-signature {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=21993697107" class="whatsapp-float" target="_blank">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 mx-auto mt-3.5" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.894 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.886-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01s-.521.074-.792.372c-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+        </svg>
+    </a>
+    
+    <!-- Seção Hero -->
+    <header class="hero-bg text-white">
+        <div class="container mx-auto px-6 py-24 md:py-32 text-center flex flex-col items-center justify-center h-screen">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4 tracking-tight">Sua Próxima Aventura Começa Agora</h1>
+            <p class="text-lg md:text-2xl mb-2 font-light">Junte-se aos milhares de viajantes que realizaram seus sonhos conosco.</p>
+            <p class="text-lg md:text-xl mb-8 bg-yellow-500 text-black font-bold inline-block px-4 py-1 rounded-md">Vagas com até 40% OFF por tempo limitado!</p>
+            <div>
+                <a href="#pacotes" class="cta-button bg-orange-500 text-white font-bold text-lg py-4 px-10 rounded-full inline-block">
+                    Ver Ofertas Exclusivas Agora!
+                </a>
+                <p class="mt-4 text-sm opacity-80">Não precisa de cartão de crédito para ver.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção de Autoridade e Confiança -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">Nós cuidamos de tudo para você só se preocupar em criar memórias.</h2>
+            <p class="max-w-3xl mx-auto text-gray-600 mb-12">Somos especialistas em transformar sonhos em realidade, com segurança e o melhor custo-benefício.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6">
+                    <div class="text-orange-500 mb-4 h-16 w-16 mx-auto">
+                         <!-- COLOQUE A URL DO SEU ÍCONE AQUI -->
+                         <img src="https://i.imgur.com/ErQihn5.png" alt="Ícone de Roteiros Personalizados" class="h-16 w-16 mx-auto">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Roteiros Personalizados</h3>
+                    <p class="text-gray-600">Sua viagem, do seu jeito. Nossos especialistas montam o roteiro perfeito para o seu perfil.</p>
+                </div>
+                <div class="p-6">
+                    <div class="text-orange-500 mb-4 h-16 w-16 mx-auto">
+                        <!-- COLOQUE A URL DO SEU ÍCONE AQUI -->
+                        <img src="https://i.imgur.com/P904x0e.png" alt="Ícone de Garantia do Melhor Preço" class="h-16 w-16 mx-auto">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Garantia do Melhor Preço</h3>
+                    <p class="text-gray-600">Cobrimos qualquer oferta da concorrência para o mesmo pacote. Simples assim.</p>
+                </div>
+                <div class="p-6">
+                    <div class="text-orange-500 mb-4 h-16 w-16 mx-auto">
+                        <!-- COLOQUE A URL DO SEU ÍCONE AQUI -->
+                        <img src="https://i.imgur.com/8r3oBtB.png" alt="Ícone de Suporte 24/7 na Viagem" class="h-16 w-16 mx-auto">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Suporte 24/7 na Viagem</h3>
+                    <p class="text-gray-600">Teve um imprevisto? Nossa equipe está pronta para te ajudar a qualquer hora, em qualquer lugar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    
+    
+    <!-- Seção de Pacotes Nacionais -->
+    <section id="pacotes" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-2">O Brasil te espera: Destinos Incríveis!</h2>
+            <p class="max-w-3xl mx-auto text-gray-600 mb-12">Pacotes selecionados a dedo pelos nossos especialistas. <span class="font-bold text-red-600">Atenção: Vagas limitadas!</span></p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden text-left">
+                    <img src="https://media.staticontent.com/media/pictures/470c512a-47e8-49b5-aaed-1c56997e60a6" alt="Fernando de Noronha" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-2">
+                           <h3 class="text-2xl font-bold">Fernando de Noronha</h3>
+                           <span class="bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full">SÓ 5 VAGAS!</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">O paraíso das águas cristalinas e vida marinha exuberante.</p>
+                        <div class="mb-4">
+                            <span class="text-gray-500 line-through">de R$ 6.999</span>
+                            <p class="text-3xl font-bold text-orange-500">12x de R$ 415</p>
+                            <span class="font-semibold">ou R$ 4.980 à vista</span>
+                        </div>
+                        <a href="#" class="cta-button w-full block text-center bg-orange-500 text-white font-bold py-3 rounded-lg hover:bg-orange-600 transition-all duration-300">
+                            Quero Conhecer o Paraíso
+                        </a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden text-left">
+                    <img src="https://content.nationalgeographic.pt/medio/2024/08/02/lencois-maranhenses-1-6c45fb9b_b2b62afb_240801151513_240802111350_1200x630.jpg" alt="Lençóis Maranhenses" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                         <div class="flex justify-between items-center mb-2">
+                           <h3 class="text-2xl font-bold">Lençóis Maranhenses</h3>
+                           <span class="bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full">MAIS VENDIDO</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Um deserto de dunas brancas e lagoas de água doce.</p>
+                        <div class="mb-4">
+                            <span class="text-gray-500 line-through">de R$ 4.599</span>
+                            <p class="text-3xl font-bold text-orange-500">12x de R$ 299</p>
+                            <span class="font-semibold">ou R$ 3.588 à vista</span>
+                        </div>
+                        <a href="#" class="cta-button w-full block text-center bg-orange-500 text-white font-bold py-3 rounded-lg hover:bg-orange-600 transition-all duration-300">
+                           Explorar essa Maravilha
+                        </a>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden text-left">
+                    <img src="https://minimundo.com.br/wp-content/uploads/2024/03/voesimples-1024x640.jpg" alt="Gramado" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                         <div class="flex justify-between items-center mb-2">
+                           <h3 class="text-2xl font-bold">Gramado - RS</h3>
+                           <span class="bg-yellow-500 text-black text-xs font-bold px-3 py-1 rounded-full">ÚLTIMAS UNIDADES</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">O charme da Europa no coração da Serra Gaúcha.</p>
+                        <div class="mb-4">
+                            <span class="text-gray-500 line-through">de R$ 2.999</span>
+                            <p class="text-3xl font-bold text-orange-500">12x de R$ 199</p>
+                            <span class="font-semibold">ou R$ 2.388 à vista</span>
+                        </div>
+                        <a href="#" class="cta-button w-full block text-center bg-orange-500 text-white font-bold py-3 rounded-lg hover:bg-orange-600 transition-all duration-300">
+                           Viver o Charme Europeu
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Seção de Pacotes Internacionais -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-2">Explore o Mundo: Experiências Únicas</h2>
+            <p class="max-w-3xl mx-auto text-gray-600 mb-12">Roteiros exclusivos que transformam viajantes em contadores de histórias.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden text-left">
+                    <img src="https://cdn2.civitatis.com/francia/paris/galeria/torre-eiffel-altura.jpg" alt="Paris" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Paris, França</h3>
+                        <p class="text-gray-600 mb-4">Viva o romance e a magia da Cidade Luz. Nosso pacote mais desejado!</p>
+                        <div class="mb-4">
+                            <span class="text-gray-500 line-through">de R$ 9.899</span>
+                            <p class="text-3xl font-bold text-orange-500">12x de R$ 680</p>
+                            <span class="font-semibold">ou R$ 8.160 à vista</span>
+                        </div>
+                        <a href="#" class="cta-button w-full block text-center bg-orange-500 text-white font-bold py-3 rounded-lg hover:bg-orange-600 transition-all duration-300">
+                            Sim, esse é o meu sonho!
+                        </a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden text-left">
+                    <img src="https://assets.dm.rccl.com/is/image/RoyalCaribbeanCruises/royal/data/ports/santorini-greece/overview/santorini-greece-oia-white-blue.jpg?$750x320$" alt="Santorini" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Santorini, Grécia</h3>
+                        <p class="text-gray-600 mb-4">O pôr do sol mais famoso do mundo te espera de braços abertos.</p>
+                        <div class="mb-4">
+                            <span class="text-gray-500 line-through">de R$ 12.500</span>
+                            <p class="text-3xl font-bold text-orange-500">12x de R$ 899</p>
+                            <span class="font-semibold">ou R$ 10.788 à vista</span>
+                        </div>
+                        <a href="#" class="cta-button w-full block text-center bg-orange-500 text-white font-bold py-3 rounded-lg hover:bg-orange-600 transition-all duration-300">
+                            Quero Ver esse Pôr do Sol
+                        </a>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="card-hover bg-white rounded-lg shadow-lg overflow-hidden text-left">
+                    <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?q=80&w=1770&auto=format&fit=crop" alt="Tóquio" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Tóquio, Japão</h3>
+                        <p class="text-gray-600 mb-4">Uma imersão na cultura que mistura tradição milenar e futuro.</p>
+                        <div class="mb-4">
+                            <span class="text-gray-500 line-through">de R$ 15.999</span>
+                            <p class="text-3xl font-bold text-orange-500">12x de R$ 1.150</p>
+                            <span class="font-semibold">ou R$ 13.800 à vista</span>
+                        </div>
+                        <a href="#" class="cta-button w-full block text-center bg-orange-500 text-white font-bold py-3 rounded-lg hover:bg-orange-600 transition-all duration-300">
+                            Descobrir o Futuro
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Seção de Promoção Urgente -->
+    <section class="py-16 bg-sky-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+                <!-- Coluna da Imagem -->
+                <div class="md:w-1/2 w-full">
+                    <img src="https://images.unsplash.com/photo-1515238152791-8216bfdf89a7?q=80&w=1772&auto=format&fit=crop" alt="Promoção para Cancún" class="rounded-lg shadow-2xl w-full h-full object-cover">
+                </div>
+                <!-- Coluna do Texto -->
+                <div class="md:w-1/2 w-full text-center md:text-left">
+                    <span class="inline-block bg-red-600 text-white text-sm font-bold tracking-widest uppercase px-3 py-1 rounded-full mb-4">Promoção Urgente da Temporada!</span>
+                    <h2 class="text-4xl font-extrabold mb-4 text-gray-800">Cancún All-Inclusive: Última Chamada!</h2>
+                    <p class="text-lg text-gray-600 mb-6">Esta é sua chance final de garantir 7 dias no paraíso caribenho com tudo incluído por um preço que não vai se repetir. Os assentos no voo charter estão quase esgotados!</p>
+                    <div class="bg-white p-4 rounded-lg shadow-md border-l-4 border-orange-500 mb-6">
+                        <p class="text-gray-500 line-through text-lg">De R$ 8.500 por pessoa</p>
+                        <p class="text-4xl font-bold text-orange-500">Por apenas R$ 5.950 à vista</p>
+                        <p class="font-semibold text-gray-700">ou 12x de R$ 495,83</p>
+                        <p class="text-red-600 font-bold mt-2">Restam apenas 3 vagas neste valor!</p>
+                    </div>
+                    <a href="#" class="cta-button w-full md:w-auto text-lg bg-orange-500 text-white font-bold py-4 px-10 rounded-full inline-block">
+                        Reservar Agora Antes que Acabe!
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção "Sobre a CEO" -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="md:flex md:items-center md:space-x-12 text-center md:text-left">
+                <div class="md:w-1/3 mb-8 md:mb-0">
+                    <img src="https://i.imgur.com/q6WjHoV.png" alt="Foto da CEO" class="rounded-full shadow-lg mx-auto w-64 h-64 object-cover">
+                </div>
+                <div class="md:w-2/3">
+                    <h2 class="text-3xl font-bold mb-4">Liberdade é poder conhecer o mundo e suas maravilhas.</h2>
+                    <p class="text-gray-600 mb-6 text-lg">"Viajar não é apenas sobre conhecer lugares novos, é sobre se encontrar. Minha paixão é criar roteiros que não apenas encantem, mas que transformem. Cada detalhe da sua viagem é pensado com o mesmo carinho que eu planejaria a minha própria, garantindo que sua única preocupação seja criar memórias inesquecíveis. Vamos juntos realizar esse sonho?"</p>
+                    <p class="font-signature text-4xl text-orange-500">Thaís Couto</p>
+                    <p class="text-gray-500 font-semibold">CEO & Fundadora</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Prova Social (Depoimentos) -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-2">Quem viajou com a gente, amou!</h2>
+            <p class="max-w-3xl mx-auto text-gray-600 mb-12">A confiança e a felicidade dos nossos clientes é o nosso maior prêmio.</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="card-hover bg-gray-50 p-8 rounded-lg shadow-lg text-left">
+                    <div class="flex text-yellow-400 mb-4">
+                        <!-- 5 Estrelas -->
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"Atendimento impecável do início ao fim! A viagem para Noronha foi a realização de um sonho, e a agência cuidou de tudo. Recomendo de olhos fechados!"</p>
+                    <div class="flex items-center">
+                        <img src="https://placehold.co/100x100/EFEFEF/333333?text=Cliente" alt="Cliente 1" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <p class="font-bold">Mariana Costa</p>
+                            <p class="text-sm text-gray-500">Fernando de Noronha</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Depoimento 2 -->
+                <div class="card-hover bg-gray-50 p-8 rounded-lg shadow-lg text-left">
+                    <div class="flex text-yellow-400 mb-4">
+                        <!-- 5 Estrelas -->
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"Tinha medo de viajar para o exterior sozinho, mas a equipe me deu todo o suporte. Paris foi incrível e o roteiro personalizado fez toda a diferença. Gratidão!"</p>
+                    <div class="flex items-center">
+                        <img src="https://placehold.co/100x100/EFEFEF/333333?text=Cliente" alt="Cliente 2" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <p class="font-bold">João Pedro</p>
+                            <p class="text-sm text-gray-500">Paris, França</p>
+                        </div>
+                    </div>
+                </div>
+                 <!-- Depoimento 3 -->
+                <div class="card-hover bg-gray-50 p-8 rounded-lg shadow-lg text-left">
+                    <div class="flex text-yellow-400 mb-4">
+                        <!-- 5 Estrelas -->
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                    </div>
+                    <p class="text-gray-600 italic mb-6">"Melhor viagem em família que já fizemos! O hotel em Gramado era perfeito para as crianças e os passeios foram ótimos. Serviço nota mil, voltaremos a comprar!"</p>
+                    <div class="flex items-center">
+                        <img src="https://placehold.co/100x100/EFEFEF/333333?text=Cliente" alt="Cliente 3" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <p class="font-bold">Família Oliveira</p>
+                            <p class="text-sm text-gray-500">Gramado, RS</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Como Funciona -->
+    <section class="py-20 bg-gray-200">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-4">Sua Viagem Perfeita em 3 Passos Simples</h2>
+            <p class="max-w-2xl mx-auto text-gray-600 mb-12">Deixe a burocracia com a gente e comece a sonhar.</p>
+            <div class="flex flex-col md:flex-row justify-center items-center gap-8 md:gap-16">
+                <div class="flex flex-col items-center">
+                    <div class="bg-orange-500 text-white rounded-full w-24 h-24 flex items-center justify-center text-4xl font-extrabold mb-4">1</div>
+                    <h3 class="text-xl font-bold">Conte-nos seu sonho</h3>
+                    <p class="max-w-xs text-gray-600">Fale diretamente com um especialista sobre sua viagem.</p>
+                </div>
+                <div class="hidden md:block text-gray-400 text-4xl">→</div>
+                <div class="flex flex-col items-center">
+                    <div class="bg-orange-500 text-white rounded-full w-24 h-24 flex items-center justify-center text-4xl font-extrabold mb-4">2</div>
+                    <h3 class="text-xl font-bold">Receba um roteiro mágico</h3>
+                    <p class="max-w-xs text-gray-600">Nossa equipe cria um plano de viagem 100% personalizado.</p>
+                </div>
+                <div class="hidden md:block text-gray-400 text-4xl">→</div>
+                <div class="flex flex-col items-center">
+                    <div class="bg-orange-500 text-white rounded-full w-24 h-24 flex items-center justify-center text-4xl font-extrabold mb-4">3</div>
+                    <h3 class="text-xl font-bold">Arrume as malas!</h3>
+                    <p class="max-w-xs text-gray-600">É hora de viver a experiência e criar memórias inesquecíveis.</p>
+                </div>
+            </div>
+            <div class="mt-12">
+                <a href="https://api.whatsapp.com/send?phone=21993697107&text=Olá!%20Gostaria%20de%20montar%20um%20roteiro%20gratuito." target="_blank" class="cta-button bg-green-500 text-white font-bold text-lg py-4 px-10 rounded-full inline-block">
+                    Montar Meu Roteiro Gratuito
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Final de CTA -->
+    <section class="py-20 bg-gray-800 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-extrabold mb-4">Não deixe a viagem dos seus sonhos para depois.</h2>
+            <p class="text-xl text-gray-300 mb-8">As melhores ofertas acabam rápido e você não vai querer ficar de fora, vai?</p>
+            <div class="bg-white text-gray-800 rounded-lg p-6 max-w-md mx-auto mb-8 shadow-2xl">
+                <p class="text-lg font-semibold">OFERTAS ESPECIAIS TERMINAM EM:</p>
+                <div id="countdown" class="text-4xl font-bold text-orange-500 my-2"></div>
+            </div>
+            <a href="#pacotes" class="cta-button bg-orange-500 text-white font-bold text-xl py-4 px-12 rounded-full inline-block">
+                Garantir Minha Viagem Agora!
+            </a>
+            <div class="mt-8">
+                <p class="text-gray-400">Ainda com dúvidas?</p>
+                <a href="https://api.whatsapp.com/send?phone=21993697107&text=Olá!%20Tenho%20uma%20dúvida%20sobre%20os%20pacotes." target="_blank" class="text-green-400 font-bold text-lg hover:underline">
+                    Fale com um especialista no WhatsApp!
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 Thaís Couto - Viagens. Todos os direitos reservados.</p>
+            <p>Build by Carlos H. Lopes</p>
+            <p class="text-sm text-gray-400">Realizando sonhos, criando memórias.</p>
+
+            <!-- Gatilho de Segurança -->
+            <div class="mt-4 border-t border-gray-700 pt-4">
+                <div class="flex justify-center items-center space-x-6 text-gray-300">
+                    <div class="flex items-center space-x-2">
+                        <!-- Ícone de Cadeado -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-400" viewBox="0 0 20 20" fill="currentColor">
+                          <path fill-rule="evenodd" d="M10 1a4.5 4.5 0 00-4.5 4.5V9H5a2 2 0 00-2 2v6a2 2 0 002 2h10a2 2 0 002-2v-6a2 2 0 00-2-2h-.5V5.5A4.5 4.5 0 0010 1zm3 8V5.5a3 3 0 10-6 0V9h6z" clip-rule="evenodd" />
+                        </svg>
+                        <span class="text-sm">Pagamento 100% seguro</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <!-- Ícone de Check/Selo -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-green-400" viewBox="0 0 20 20" fill="currentColor">
+                          <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                        </svg>
+                        <span class="text-sm">Site autenticado</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button id="back-to-top-btn" title="Voltar ao topo" class="hidden fixed bottom-10 left-10 bg-orange-500 text-white w-12 h-12 rounded-full shadow-lg z-50 flex items-center justify-center transition-opacity duration-300 hover:bg-orange-600">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+        </svg>
+    </button>
+
+    <script>
+        // Simples Countdown Timer
+        const countdownDate = new Date().getTime() + 24 * 60 * 60 * 1000;
+
+        const countdownFunction = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countdownDate - now;
+
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            const countdownElement = document.getElementById("countdown");
+            if (countdownElement) {
+                countdownElement.innerHTML = 
+                    (hours < 10 ? '0' : '') + hours + "h " + 
+                    (minutes < 10 ? '0' : '') + minutes + "m " + 
+                    (seconds < 10 ? '0' : '') + seconds + "s ";
+            }
+
+            if (distance < 0) {
+                clearInterval(countdownFunction);
+                if (countdownElement) {
+                    countdownElement.innerHTML = "OFERTAS ENCERRADAS";
+                }
+            }
+        }, 1000);
+
+        // Botão Voltar ao Topo
+        const backToTopButton = document.getElementById('back-to-top-btn');
+
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        };
+
+        backToTopButton.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
+
